@@ -1,5 +1,8 @@
 name: ci
 
+env:
+  ENABLE_GIT_REVISION_DATE: 'True'
+
 on:
   push:
     branches:

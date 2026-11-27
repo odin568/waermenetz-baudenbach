@@ -19,8 +19,9 @@ markdown_extensions:
 plugins:
   - privacy
   - git-revision-date-localized:
+      enabled: !ENV [ENABLE_GIT_REVISION_DATE, False] #Disabled locally
       type: datetime
-      fallback_to_build_date: true
+      timezone: Europe/Berlin
       exclude:
         - "index.md"
         - "Impressum.md"
