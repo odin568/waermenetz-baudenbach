@@ -7,7 +7,7 @@ hide:
 !!! info "Aktueller Hinweis"
 
     Vielen Dank für die vielen Rückmeldungen für die geplante Erweiterung!  
-    Alle Interessenten haben weitere Informationen per Mail erhalten.
+    Alle Interessenten haben weitere Informationen per Mail erhalten.  
     Weitere Informationen erhalten sie [hier](Projekt/Erweiterung.md).
 
 ![Logo](assets/waermenetz_logo_text_transparent.png){ width="400" loading=lazy .off-glb }
