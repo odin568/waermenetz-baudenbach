@@ -15,7 +15,7 @@ Von diesem Netzerweiterungspunkt aus kann künftig die sogenannte „Baumsiedlun
 
 Dieser kann künftig genutzt werden, um einen Teil der sogenannten „Vogelsiedlung“ über die Veit-vom-Berg-Straße mit Nahwärme zu versorgen.
 
-Diese Überlegungen wurden bei einer offenen Bürgerversammlung am 23.09.2026 vorgestellt. Gleichzeitig wurden die interessierten Bürgerinnen und Bürger gebeten, die :fontawesome-solid-file-pdf: [Erfassungsbögen](../assets/Erhebungsbogen.pdf) bis zum **07.10.2026** einzureichen.
+Diese Überlegungen wurden bei einer offenen Bürgerversammlung am 23.09.2026 vorgestellt. Gleichzeitig wurden die interessierten Bürgerinnen und Bürger gebeten, die :fontawesome-solid-file-pdf: [Erfassungsbögen](./assets/Erhebungsbogen.pdf) bis zum **07.10.2026** einzureichen.
 
 Auf Grundlage der eingegangenen Erfassungsbögen kann anschließend ein konkreter Netzentwurf erstellt und die zu erwartenden Kosten können kalkuliert werden.
 
@@ -29,6 +29,12 @@ Alle übrigen Interessenten wurden zu einer weiteren Versammlung am Dienstag, de
 
 Ziel der Versammlung war es, offene Fragen zu klären und allen Haushalten eine fundierte Entscheidungsgrundlage zu bieten. So konnte jeder Haushalt anhand der vorgestellten Informationen selbst entscheiden, ob ein Nahwärmeanschluss infrage kommt.
 
-## Wirtschaftlichkeitsanalyse
+## Wirtschaftlichkeitsanalyse und erster Trassenplan
 
 Auf Basis der Rückmeldungen wird nun die technische Planung weiter konkretisiert. Anschließend erfolgt eine wirtschaftliche Betrachtung der einzelnen Anschlüsse, um die zu erwartenden Kosten zu ermitteln.
+
+Gleichzeitig wird ein erster Entwurf eines Trassenplans erstellt als Basis für die weitere Planung.
+
+## Häuserschau
+
+Am 09.12. und 10.12. erfolgt die Häuserschau aller Anwesen. Details werden rechtzeitig bekannt gegeben.
