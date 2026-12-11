@@ -34,9 +34,9 @@ Registergericht: Amtsgericht Fürth
 
 Diese wird vertreten durch die Geschäftsführer:
 
-* Hudezeck, Johannes
-* Helm, Reinhold
-* Zellner, Markus
+* Johannes Hudezeck
+* Reinhold Helm
+* Markus Zellner
 
 ## Kontakt
 

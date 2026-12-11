@@ -37,4 +37,4 @@ Gleichzeitig wird ein erster Entwurf eines Trassenplans erstellt als Basis für 
 
 ## Häuserschau
 
-Am 09.12. und 10.12. erfolgt die Häuserschau aller Anwesen. Details werden rechtzeitig bekannt gegeben.
+Am 09.12. und 10.12. erfolgte die Häuserschau aller 44 Anwesen. Vielen Dank an die gute Zusammenarbeit!
