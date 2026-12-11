@@ -25,7 +25,7 @@ plugins:
       exclude:
         - "index.md"
         - "Impressum.md"
-
+        - "Projekt/Netzplan.md"
 
 nav:
   - Startseite: index.md
