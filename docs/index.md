@@ -10,7 +10,9 @@ hide:
 
 ![Bauplane](assets/bauplane_reduziert.png){ loading=lazy .off-glb }
 
-## Veröffentlichungen / Presse
+## Veröffentlichungen und Presseberichte
+
+Hier finden Sie bisherige Presseberichte und Veröffentlichungen rund um unser Nahwärmeprojekt in Baudenbach.
 
 ### Zeitungsbericht FLZ 08.08.2026
 
@@ -24,3 +26,7 @@ hide:
 ### Zeitungsbericht FLZ 19.11.2026
 
 ![Zeitungsbericht Richtfest](assets/zeitungsbericht_02_richtfest.png){ loading=lazy width=400px data-title="Zeitungsbericht FLZ 19.11.2026" }
+
+### Zeitungsbericht FLZ 19.12.2026
+
+![Zeitungsbericht Vorstellung](assets/zeitungsbericht_03_vorstellung.png){ loading=lazy width=400px data-title="Zeitungsbericht FLZ 19.12.2026" }
