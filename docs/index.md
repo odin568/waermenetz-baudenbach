@@ -8,7 +8,10 @@ hide:
 
 ## Baudenbach denkt heute schon an morgen!
 
-![Bauplane](assets/bauplane_reduziert.png){ loading=lazy .off-glb }
+Ein Wärmenetz von Bürgern für Bürger – gemeinsam für eine nachhaltige und zukunftssichere Wärmeversorgung in Baudenbach.
+
+![Bauplane](assets/bauplane_reduziert.png){ loading=lazy .off-glb }  
+*Stand: Mai 2026*
 
 ## Veröffentlichungen und Presseberichte
 
