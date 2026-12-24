@@ -12,5 +12,8 @@ theme:
 extra:
   generator: false
 
+extra_javascript:
+  - https://unpkg.com/magic-snowflakes/dist/snowflakes.auto.min.js
+
 extra_css:
   - assets/stylesheets/extra.css
